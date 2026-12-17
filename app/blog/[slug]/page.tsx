@@ -1,12 +1,12 @@
 export async function generateStaticParams() {
     return [
         { slug: 'nextjs-vvedenie' },
-        { slug: 'react-osnovy' }
+        { slug: 'react-osnovy' },
     ];
 }
 
 export default async function BlogPost({
-    params
+    params,
 }: {
     params: Promise<{ slug: string }>;
 }) {
